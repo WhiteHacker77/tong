@@ -1,0 +1,22 @@
+'use strict';
+const TEXT = {
+ bn: { online:'জন অনলাইনে', tag:'শুধু ১৮+ এর জন্য', title:'এক কাপ চা,\nএকজন অচেনা মানুষ।', sub:'টংয়ের বেঞ্চে বসার মতোই: নাম-পরিচয় ছাড়া মন খুলে আড্ডা দিন।',
+  f1:'সাইন আপ লাগে না', f2:'Next চাপলেই সব মুছে যায়', f3:'নম্বর ও সোশ্যাল আইডি পাঠানো যায় না', age:'আমার বয়স ১৮ বা তার বেশি', start:'আড্ডা শুরু করি',
+  note:'অন্যজন স্ক্রিনশট বা রেকর্ড রাখতে পারে। কাউকে টাকা পাঠাবেন না।', rulesTitle:'টংয়ের নিয়ম', r1:'বড়দের আড্ডা: কথার জন্য কেউ ব্যান হয় না।', r2:'ফোন নম্বর, সোশ্যাল আইডি ও লিংক যায় না।', r3:'জোর করবেন না। না মানে না।', r4:'১৮ এর কম বয়সী বা হুমকি দেখলে রিপোর্ট করুন।', keys:'কিবোর্ড: Enter পাঠায়, Esc পরের জন।',
+  stranger:'অচেনা বন্ধু', off:'সংযোগ নেই', wait:'কাউকে খুঁজছি…', chat:'আড্ডা চলছে', done:'চলে গেছেন', typing:'লিখছেন…',
+  searching:'চা বানানো হচ্ছে… একটু বসুন।', matched:'একজন বেঞ্চে বসেছেন। হাই বলুন!', t1:'কাচ্চি নাকি তেহারি?', t2:'আজকের খেলা দেখলেন?', t3:'বৃষ্টির দিনে কী করেন?', t4:'আপনার জেলার সেরা খাবার?',
+  ph:'কিছু লিখুন…', phWait:'একটু অপেক্ষা করুন…', left:'উনি উঠে গেছেন। আগের সব মুছে ফেলা হয়েছে।', age_end:'এই সাইট শুধু ১৮+ এর জন্য, তাই চ্যাটটি শেষ করা হলো।', findNew:'নতুন কাউকে খুঁজুন',
+  b_number:'যায়নি: ফোন নম্বর পাঠানো যায় না', b_social:'যায়নি: সোশ্যাল আইডি বা অ্যাপের কথা পাঠানো যায় না', b_link:'যায়নি: লিংক পাঠানো যায় না', failed:'যায়নি, আবার চেষ্টা করুন', checking:'যাচাই হচ্ছে…',
+  asked:'অনুমতি চাওয়া হয়েছে। উনি রাজি হলে চালু হবে।', ask:'উনি ছবি/ভয়েস চালু করতে চান।', yes:'রাজি', no:'না', on:'ছবি/ভয়েস চালু হলো।', tap:'দেখতে চাপুন', voiceOff:'ভয়েস এখনো চালু হয়নি।', noMic:'মাইক্রোফোনের অনুমতি পাওয়া যায়নি।', rec:'রেকর্ড হচ্ছে। পাঠাতে আবার মাইক চাপুন (সর্বোচ্চ ২০ সেকেন্ড)।', badImg:'ছবিটি খোলা গেল না।', banned:'একাধিক রিপোর্টের কারণে কিছুক্ষণের জন্য বন্ধ।',
+  why:'কেন রিপোর্ট করছেন?', wMinor:'১৮ এর কম বয়সী মনে হচ্ছে', wThreat:'হুমকি বা ব্ল্যাকমেইল', wOther:'ভালো লাগছে না', cancel:'বাতিল',
+  back:'ফিরে যান', report:'রিপোর্ট', photo:'ছবি পাঠান', send:'পাঠান', mic:'ভয়েস রেকর্ড', theme:'আলো/অন্ধকার' },
+ en: { online:'online', tag:'Adults only, 18+', title:'One cup of tea,\none stranger.', sub:'Like sharing a bench at a tea stall: talk openly, no names needed.',
+  f1:'No sign up', f2:'Press Next and it is all erased', f3:'Numbers and social IDs cannot be sent', age:'I am 18 or older', start:'Start chatting',
+  note:'The other person can still screenshot or record. Never send money.', rulesTitle:'Tea stall rules', r1:'Adult chat: nobody is banned for words.', r2:'Phone numbers, social IDs and links are not delivered.', r3:'Never pressure anyone. No means no.', r4:'Report anyone under 18 or making threats.', keys:'Keyboard: Enter sends, Esc finds the next person.',
+  stranger:'Stranger', off:'No connection', wait:'Looking for someone…', chat:'Chatting', done:'Left', typing:'Typing…',
+  searching:'Pouring the tea… one moment.', matched:'Someone sat down. Say hi!', t1:'Kacchi or tehari?', t2:'Did you watch the match?', t3:'What do you do on rainy days?', t4:'Best food from your district?',
+  ph:'Write something…', phWait:'Please wait…', left:'They left. Everything has been erased.', age_end:'This site is 18+ only, so the chat was ended.', findNew:'Find someone new',
+  b_number:'Not sent: phone numbers are not allowed', b_social:'Not sent: social IDs and app names are not allowed', b_link:'Not sent: links are not allowed', failed:'Not sent, try again', checking:'Checking…',
+  asked:'Permission requested. It turns on if they agree.', ask:'They want to turn on photo/voice.', yes:'Allow', no:'No', on:'Photo/voice is on.', tap:'Tap to view', voiceOff:'Voice is not switched on yet.', noMic:'Microphone permission was not given.', rec:'Recording. Tap the mic again to send (20 seconds max).', badImg:'Could not open that picture.', banned:'Closed for a while after several reports.',
+  why:'Why are you reporting?', wMinor:'Seems under 18', wThreat:'Threat or blackmail', wOther:'I do not like this chat', cancel:'Cancel',
+  back:'Back', report:'Report', photo:'Send photo', send:'Send', mic:'Record voice', theme:'Light/dark' } };
